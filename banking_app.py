@@ -14,6 +14,6 @@ class BankAccount:
         if amount <= 0:
            raise ValueError("Withdrawal amount must be positive")
         if amount >= self.balance:
-            raise ValueError("Insufficient funds")
+            raise ValueError("Insufficient balance")
         self.balance -= amount
         return self.balance
