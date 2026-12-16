@@ -11,9 +11,9 @@ class BankAccount:
         return self.balance
 
     def withdraw(self, amount):
-       # if amount <= 0:
-           # raise ValueError("Withdrawal amount must be positive")
-       # if amount >= self.balance:
-            #raise ValueError("Insufficient funds")
+        if amount <= 0:
+           raise ValueError("Withdrawal amount must be positive")
+        if amount >= self.balance:
+            raise ValueError("Insufficient funds")
         self.balance -= amount
         return self.balance
